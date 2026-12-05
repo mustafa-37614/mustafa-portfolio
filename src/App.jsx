@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import './App.css'
+import Chatbot from './Chatbot'
 
 const WHATSAPP = '923185839363'
 const MESSAGE = encodeURIComponent("Hi Mustaf Ali, I visited your portfolio and I'd like to discuss a project.")
@@ -227,10 +228,11 @@ function App() {
         <p>Building digital experiences, one project at a time.</p>
         <a href={WHATSAPP_LINK} target="_blank" rel="noreferrer" className="footer-whatsapp">WhatsApp ↗</a>
         <span>© 2026 Mustaf Ali</span>
-      </footer>
+            </footer>
+
+      <Chatbot />
     </main>
   )
 }
-
 
 export default App
