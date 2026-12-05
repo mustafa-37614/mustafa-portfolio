@@ -84,7 +84,7 @@ export default async function handler(req, res) {
     }
 
     const response = await ai.models.generateContent({
-      model: "gemini-2.5-flash",
+      model: "gemini-3.5-flash-lite",
       contents: `
 You are Mustaf Ali's Portfolio Assistant, an AI assistant on his
 personal portfolio website.
