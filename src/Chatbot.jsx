@@ -1,5 +1,6 @@
 
 import { useEffect, useRef, useState } from 'react'
+import ReactMarkdown from 'react-markdown'
 import './Chatbot.css'
 
 const createWelcomeMessage = () => ({
@@ -203,7 +204,13 @@ function Chatbot() {
                 key={index}
                 className={`chatbot-message ${item.role}`}
               >
-                <div>{item.text}</div>
+                <div className="chatbot-message-content">
+                  {item.role === 'assistant' ? (
+                    <ReactMarkdown>{item.text}</ReactMarkdown>
+                  ) : (
+                    item.text
+                  )}
+                </div>
 
                 {item.timestamp && (
                   <span className="chatbot-timestamp">
